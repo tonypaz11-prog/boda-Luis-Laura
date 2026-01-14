@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Invitación de Boda | Laura & Luis</title>
+<style>
+  body {
+    font-family: 'Georgia', serif;
+    background: #fffaf2;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  .container {
+    max-width: 700px;
+    margin: auto;
+    padding: 40px 20px;
+  }
+  h1 {
+    color: #8a3ab9;
+    font-size: 2.8rem;
+    margin-bottom: 0;
+  }
+  p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+  }
+  .photo {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 20px;
+    margin: 20px auto;
+    display: block;
+  }
+  .btn-play {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #8a3ab9;
+    color: #fff;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: .3s ease;
+  }
+  .btn-play:hover {
+    background: #6b2480;
+  }
+  @media (max-width: 600px) {
+    h1 { font-size: 2rem; }
+    p { font-size: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>✨ Laura & Luis ✨</h1>
+
+  <img src="https://tu-imagen-aqui.jpg" alt="Laura y Luis" class="photo">
+
+  <p>Nos vamos a casar el</p>
+  <p><strong>14 de Febrero de 2026</strong></p>
+  <p>A las <strong>5:00 PM</strong></p>
+  <p>¡Queremos celebrarlo contigo!</p>
+
+  <!-- Botón para reproducir canción -->
+  <audio id="song" src="https://tu-cancion-url.mp3"></audio>
+  <a href="#" class="btn-play" onclick="document.getElementById('song').play(); return false;">
+    🎵 Dale play a nuestra canción
+  </a>
+
+  <p>📍 Hacienda El Encanto, Guadalajara, México</p>
+
+</div>
+
+</body>
+</html>
